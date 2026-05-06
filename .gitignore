@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Node / Python (when code lands)
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+dist/
+
+# Local config + scratch
+.env
+.env.*
+!.env.example
+*.local
+scratch/
